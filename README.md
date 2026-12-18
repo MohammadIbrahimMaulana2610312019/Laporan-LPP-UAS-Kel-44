@@ -1,27 +1,21 @@
 # Kelompok-Empat
-# Mini Programming Project
+# 🏎️ Cargo Blitz V2 🏎️
 
-## 1. Group Information
+## 1. Team Information
 
 **Class:** A  
 **Group:** 4
 
-### Group Members
+### Team Members
 
-| No. | Name | Student ID | Role |
-|---|---|---|---|
-| 1 | Zalfaa Rihhadatul Aisyah | 2610312011 | Testing & Documentation |
-| 2 | Mohammad Ibrahim Maulana | 2610312019 | Project Coordinator |
-| 3 | Maura Nurul Safira | 2610312025 | Flowchart |
-| 4 | Naflah Kania Chandra | 2610312028 | Algorithm |
-| 5 | Siraj Zahri Ayyubi | 2610312034 | Java Script |
+| No. | Name | Student ID |
+|---|---|---|
+| 1 | Felicia Grace Zefanya Usmany | 2610312012 |  
+| 2 | Mohammad Ibrahim Maulana | 2610312019 | 
+| 3 | Siraj Zahri Ayyubi | 2610312034 | 
+
 
 ---
-
-## 2. Project Title
-
-Number Guessing Game : Personal Budget Calculator
-
 ---
 
 ## 3. Project Description
