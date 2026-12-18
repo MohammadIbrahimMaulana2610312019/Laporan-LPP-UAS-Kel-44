@@ -19,9 +19,9 @@
 ---
 ---
 
-## 3. Project Description
+## 2. Project Description
 
-A website designed to help users calculate their personal financial situation in a simple way
+Cargo Blitz adalah aplikasi berbasis web yang dikembangkan menggunakan Node.js, Express (^5.3.0), EJS (^7.0.2), dan express-ejs-layouts (^2.5.1). Server dijalankan pada port 3000 melalui berkas cargo-blitz-v2/server.js, sedangkan model kendaraan dan perhitungan pengiriman dipisahkan di cargo-blitz-v2/models/cargoModel.js.
 
 
 ## 4. Objectives
