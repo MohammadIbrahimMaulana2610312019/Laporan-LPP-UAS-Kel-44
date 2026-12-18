@@ -1,6 +1,7 @@
 # Laporan-LPP-UAS-Kel-4
 
-Anggota Kelompok :
+Anggota Kelompok 
+
 1.Felicia Grace Zefanya Usmany	2610312012
 
 2.Mohammad Ibrahim Maulana	2610312019
