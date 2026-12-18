@@ -2,7 +2,8 @@
 # 🏎️ Cargo Blitz V2 🏎️
 
 ## 1. Team Information
-
+**Project**: Cargo Blitz V2       
+**Course**: Logika Pemrograman     
 **Class:** A  
 **Group:** 4
 
